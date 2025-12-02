@@ -1,0 +1,32 @@
+.app-container {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  /* padding: 20px; */
+}
+
+.file-uploader {
+  margin-top: 20px;
+}
+
+.file-uploader input {
+  margin-bottom: 10px;
+}
+
+.file-uploader button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.file-uploader button:hover {
+  background-color: #45a049;
+}
+
+.response {
+  margin-top: 20px;
+  color: #333;
+  font-size: 16px;
+}
